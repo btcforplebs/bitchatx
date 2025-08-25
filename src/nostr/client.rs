@@ -16,6 +16,7 @@ const DEFAULT_RELAYS: &[&str] = &[
     "wss://relay.primal.net",    // Primal relay - good performance
     "wss://offchain.pub",        // Offchain relay - stable connection
     "wss://nostr21.com",         // Nostr21 relay - additional redundancy
+    "wss://relay.btcforplebs.com", //BTCforPlebs Relay - Personal Backup
 ];
 
 pub struct NostrClient {
